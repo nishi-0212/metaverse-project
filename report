@@ -4,7 +4,6 @@
     <head>
   <script src="https://aframe.io/releases/1.2.0/aframe.min.js"></script>
         <script src="https://unpkg.com/aframe-text-geometry-component/dist/aframe-text-geometry-component.min.js"></script>
-    <script src="myfont.typeface.js"></script>
 </head>
   <body> 
      
@@ -16,8 +15,6 @@
   <!-- Using the asset management system. -->
   <a-video src="#penguin-sledding" width="16" height="9" position="4.632 5.296 5.939  " rotation="0 -90 0"></a-video>
 
-  <!-- Defining the URL inline. Not recommended but more comfortable for web developers. -->
-  <a-video src="airbending.mp4"></a-video>
         
         
         <!-- Ground -->
@@ -48,8 +45,8 @@
     
    
    <a-assets>
-        <a-asset-item id="optimerBoldFont" src="https://rawgit.com/mrdoob/three.js/dev/examples/fonts/optimer_bold.typeface.json"></a-asset-item>
-        <a-mixin id="boldFont" text="font: #optimerBoldFont"></a-mixin>
+        <a-asset-item id="optimerBoldFont" src="optimer_bold.typeface.json"></a-asset-item>
+        <a-mixin id="boldFont" text-geometry="font: #optimerBoldFont"></a-mixin>
       </a-assets>
 
       <a-entity mixin="boldFont" text-geometry="value: T E A M -M E M B E R S"  position="-22.259 6.002 -2.868" rotation="3.530 -1.432 -0.159" scale="1  2 2" size="0.7"></a-entity>

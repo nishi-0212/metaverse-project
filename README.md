@@ -25,6 +25,7 @@ metaverse-project/
 ├── index.html           # project report room
 ├── report               # another version of the report room (HTML)
 ├── *.glb                # 3D models
+├── optimer_bold.*       # font for the 3D lettering, with its license
 └── *.jpg                # textures and images
 ```
 
